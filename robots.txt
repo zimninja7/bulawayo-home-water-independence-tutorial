@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zimninja7.github.io/bulawayo-home-water-independence-tutorial/sitemap.xml
